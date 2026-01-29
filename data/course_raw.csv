@@ -1,0 +1,17 @@
+course_id,course_name,department_code,faculty_id,credits,level,active_flag
+CS101,Intro CS Topic 1,CS,FSCI,20,4,Y
+CS102,Intro CS Topic 2,CS,FSCI,10,6,Y
+CS103,Intro CS Topic 3,CS,FSCI,10,5,Y
+CS104,Intro CS Topic 4,CS,FSCI,10,4,Y
+CS105,Intro CS Topic 5,CS,FSCI,20,4,Y
+EE101,Intro EE Topic 1,EE,FSCI,20,7,Y
+EE102,Intro EE Topic 2,EE,FSCI,10,4,Y
+EE103,Intro EE Topic 3,EE,FSCI,10,5,Y
+EE104,Intro EE Topic 4,EE,FSCI,10,4,Y
+EE105,Intro EE Topic 5,EE,FSCI,20,5,Y
+ME101,Intro ME Topic 1,ME,FSCI,20,7,Y
+ME102,Intro ME Topic 2,ME,FSCI,10,7,Y
+ME103,Intro ME Topic 3,ME,FSCI,20,6,Y
+ME104,Intro ME Topic 4,ME,FSCI,10,5,Y
+ME105,Intro ME Topic 5,ME,FSCI,20,7,Y
+XX999,Ghost Course,XX,FXXX,-10,9,Y

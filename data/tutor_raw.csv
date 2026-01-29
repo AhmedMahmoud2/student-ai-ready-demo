@@ -1,0 +1,17 @@
+tutor_id,tutor_name,email,department_code,role,active_flag
+TCS01,Tutor CS-1,tutor_cs1@uni.edu,CS,lecturer,Y
+TCS02,Tutor CS-2,tutor_cs2@uni.edu,CS,lecturer,Y
+TCS03,Tutor CS-3,tutor_cs3@uni.edu,CS,tutor,Y
+TCS04,Tutor CS-4,tutor_cs4@uni.edu,CS,tutor,Y
+TCS05,Tutor CS-5,tutor_cs5@uni.edu,CS,lecturer,Y
+TEE01,Tutor EE-1,tutor_ee1@uni.edu,EE,tutor,Y
+TEE02,Tutor EE-2,tutor_ee2@uni.edu,EE,tutor,Y
+TEE03,Tutor EE-3,tutor_ee3@uni.edu,EE,lecturer,Y
+TEE04,Tutor EE-4,tutor_ee4@uni.edu,EE,tutor,Y
+TEE05,Tutor EE-5,tutor_ee5@uni.edu,EE,lecturer,Y
+TME01,Tutor ME-1,tutor_me1@uni.edu,ME,lecturer,Y
+TME02,Tutor ME-2,tutor_me2@uni.edu,ME,lecturer,Y
+TME03,Tutor ME-3,tutor_me3@uni.edu,ME,tutor,Y
+TME04,Tutor ME-4,tutor_me4@uni.edu,ME,lecturer,Y
+TME05,Tutor ME-5,tutor_me5@uni.edu,ME,tutor,Y
+TXX00,Unknown Tutor,bad-email,,tutor,Y

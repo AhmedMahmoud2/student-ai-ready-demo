@@ -1,0 +1,25 @@
+student_id,disability_flag,disability_type,adjustments,last_updated
+S00004,Y,ADHD,Extra time,2025-12-03
+S00009,Y,Mobility,Accessible materials,2025-12-22
+S00019,Y,Visual,Extra time,2025-12-11
+S00021,Y,ADHD,Extra time,2025-12-10
+S00041,Y,ADHD,Accessible materials,2025-12-18
+S00044,Y,Dyslexia,Note taker,2025-12-09
+S00049,Y,Dyslexia,Quiet room,2025-12-01
+S00057,Y,Visual,None,2025-12-10
+S00058,Y,Visual,None,2025-12-15
+S00063,Y,Dyslexia,Extra time,2025-12-15
+S00086,Y,Visual,Extra time,2025-12-29
+S00093,Y,Visual,Quiet room,2025-12-07
+S00123,Y,Hearing,Quiet room,2025-12-30
+S00128,Y,Autism,Note taker,2025-12-14
+S00129,Y,Dyslexia,Quiet room,2025-12-02
+S00142,Y,Autism,None,2025-12-23
+S00158,Y,Dyslexia,None,2025-12-29
+S00163,Y,Dyslexia,Quiet room,2025-12-29
+S00178,Y,Dyslexia,Accessible materials,2025-12-21
+S00186,Y,Visual,Accessible materials,2025-12-04
+S00198,Y,Autism,Accessible materials,2025-12-16
+S00211,Y,Autism,None,2025-12-02
+S00217,Y,Mobility,Accessible materials,2025-12-21
+S99999,Y,Unknown,None,2025-12-10

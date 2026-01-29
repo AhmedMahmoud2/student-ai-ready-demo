@@ -1,0 +1,45 @@
+student_id,wellbeing_flag,wellbeing_notes,last_updated
+S00004,Y,Reported financial stress impacting attendance.,2025-12-28
+S00009,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-29
+S00010,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-04
+S00016,Y,No concerns reported.,2025-12-07
+S00022,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-28
+S00026,Y,Reported financial stress impacting attendance.,2025-12-26
+S00030,Y,Bereavement support requested.,2025-12-16
+S00031,Y,No concerns reported.,2025-12-02
+S00039,Y,Reported financial stress impacting attendance.,2025-12-11
+S00043,Y,Bereavement support requested.,2025-12-30
+S00047,Y,Reported financial stress impacting attendance.,2025-12-31
+S00048,Y,No concerns reported.,2025-12-17
+S00049,Y,Reported financial stress impacting attendance.,2025-12-14
+S00051,Y,Reported financial stress impacting attendance.,2025-12-26
+S00053,Y,Bereavement support requested.,2025-12-06
+S00062,Y,Bereavement support requested.,2025-12-15
+S00083,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-29
+S00085,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-28
+S00100,Y,No concerns reported.,2025-12-27
+S00104,Y,Requested counselling support.,2025-12-26
+S00109,Y,Bereavement support requested.,2025-12-29
+S00111,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-29
+S00119,Y,No concerns reported.,2025-12-02
+S00120,Y,Requested counselling support.,2025-12-18
+S00121,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-02
+S00124,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-18
+S00129,Y,Bereavement support requested.,2025-12-22
+S00130,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-22
+S00141,Y,Bereavement support requested.,2025-12-03
+S00146,Y,Requested counselling support.,2025-12-07
+S00147,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-31
+S00149,Y,Requested counselling support.,2025-12-08
+S00151,Y,Bereavement support requested.,2025-12-23
+S00154,Y,Requested counselling support.,2025-12-22
+S00160,Y,Reported financial stress impacting attendance.,2025-12-01
+S00163,Y,Reported financial stress impacting attendance.,2025-12-08
+S00169,Y,Anxiety disclosed; referred to wellbeing services.,2025-12-15
+S00175,Y,Reported financial stress impacting attendance.,2025-12-15
+S00186,Y,Requested counselling support.,2025-12-17
+S00205,Y,Requested counselling support.,2025-12-24
+S00206,Y,Reported financial stress impacting attendance.,2025-12-22
+S00207,Y,Requested counselling support.,2025-12-11
+S00208,Y,Requested counselling support.,2025-12-11
+,Y,Missing student id,2025-12-10

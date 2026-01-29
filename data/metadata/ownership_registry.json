@@ -1,0 +1,17 @@
+{
+  "dataminai.bronze.students_raw": {
+    "owner_group": "data_engineering",
+    "steward_group": "data_stewards",
+    "domain": "student"
+  },
+  "dataminai.bronze.attendance_raw": {
+    "owner_group": "data_engineering",
+    "steward_group": "data_stewards",
+    "domain": "attendance"
+  },
+  "dataminai.gold.student_risk": {
+    "owner_group": "ai_team",
+    "steward_group": "data_stewards",
+    "domain": "student"
+  }
+}
